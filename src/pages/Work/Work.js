@@ -29,7 +29,7 @@ export const Work = () => {
             <span className='HomeSerif Bold'>storytelling</span>, and <br />
             digital craft.{' '}
             <h6 className='after_thought'>
-              available for freelance
+              visual designer <span>available for freelance</span>
               <br />
             </h6>
             <ScrollDownIconCircle />

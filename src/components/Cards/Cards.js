@@ -31,6 +31,26 @@ export const Cards = () => {
             <button className='Button_website'>view</button>
           </div>
         </Link>
+        <Link to='/work/editorial' className='IndieCard edit'>
+          <img className='CardImageHome edit' src={singles} alt={singles} />
+          <div className='CardDek edit'>
+            <h2 className='Card_hed'>Selected Works</h2>
+            <div className='hed_and_blurb edit'>
+              <h6 className='Card_blurb'>
+                Print, Digital, Art direction
+                {/* Layout, typography, and visual storytelling */}
+              </h6>
+              <p className='Card_p'>
+                {/* A selection of projects spanning editorial, branding, and
+                interactive experiences, created for publications and clients
+                across a range of industries. */}
+                A selection of editorial and interactive projects, including
+                magazine layouts, digital experiences, and other creative work.
+              </p>
+            </div>
+            <button className='Button_website'>view</button>
+          </div>
+        </Link>
         <Link to='/work/wh' className='IndieCard'>
           <img className='CardImageHome wh' src={wh} alt={wh} />
           <div className='CardDek wh'>
