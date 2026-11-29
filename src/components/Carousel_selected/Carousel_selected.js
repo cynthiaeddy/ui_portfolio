@@ -36,9 +36,6 @@ export const Carousel_selected = () => {
             src={selected_items[currentIndex].image}
             alt={selected_items[currentIndex].title}
           />
-          <h1 className='carousel-title'>
-            {selected_items[currentIndex].title}
-          </h1>
         </div>
 
         <button
@@ -58,7 +55,7 @@ export const Carousel_selected = () => {
               onClick={() => goToSlide(index)}></button>
           ))}
         </div>
-        <h6 className='after_thought'>print editorial</h6>
+        <h6 className='carousel-title'>{selected_items[currentIndex].title}</h6>
       </div>
     </>
   )
