@@ -1,7 +1,6 @@
 html,
 body {
   height: 100%;
-
 }
 body {
   display: flex;
@@ -14,7 +13,6 @@ body {
   margin: 0;
   padding: 0;
 }
-
 
 html {
   scroll-behavior: smooth;
@@ -37,7 +35,6 @@ html {
 
 /* font-family: neue-haas-grotesk-text, sans-serif; */
 
-
 .react-player__shadow {
   background: none !important;
 }
@@ -45,13 +42,12 @@ html {
   background: none !important;
 }
 
-
 .AppContainer {
   width: 100vw;
   font-family: neue-haas-grotesk-display, sans-serif;
   font-style: normal;
   text-align: center;
-  background: #FAF9F8;
+  background: #faf9f8;
   overflow-y: scroll;
   content: '';
   display: flex;
@@ -62,41 +58,41 @@ html {
   z-index: 10;
   min-height: 100vh;
 }
-.HomeButtonContainer{
+.HomeButtonContainer {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
-
 
 ul {
   padding: 0;
   list-style-type: none;
 }
 .TopContainer {
-  margin:auto;
+  margin: auto;
   margin-top: 24rem;
 }
 .main_type {
   font-size: 23rem;
   font-family: neue-haas-grotesk-text, sans-serif;
   text-transform: lowercase;
-  font-weight:600;
-  letter-spacing: -.05em;
-  line-height: .85;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 0.85;
   text-align: left;
-  margin-left: -1rem
+  margin-left: -1rem;
 }
 
-h4,.leadin {
+h4,
+.leadin {
   font-size: 1.9rem;
-  color:white;
+  color: white;
   text-transform: initial;
-  letter-spacing: .1rem;
+  letter-spacing: 0.1rem;
   font-weight: 400;
-   font-family: "neue-haas-grotesk-display", sans-serif;
-   text-align: left;
-   line-height: 1.6;
+  font-family: 'neue-haas-grotesk-display', sans-serif;
+  text-align: left;
+  line-height: 1.6;
 }
 
 h6 {
@@ -104,63 +100,57 @@ h6 {
   font-weight: 600;
   font-size: 1.3rem;
   text-align: left;
-  line-height: 1.5
+  line-height: 1.5;
 }
 h5 {
-     font-family: "neue-haas-grotesk-display", sans-serif;
-     font-size: 1.7rem;
-     color: rgba(255,255,255, .85);
-     text-transform: initial;
-     letter-spacing: .1rem;
-     line-height: 1.6;
-
-
+  font-family: 'neue-haas-grotesk-display', sans-serif;
+  font-size: 1.7rem;
+  color: rgba(255, 255, 255, 0.85);
+  text-transform: initial;
+  letter-spacing: 0.1rem;
+  line-height: 1.6;
 }
 
 .BottomContainer {
   margin: auto;
   margin-top: 6rem;
   margin-bottom: 6rem;
-  width: 95rem
-
+  width: 95rem;
 }
 
 .Button_website {
   font-family: neue-haas-grotesk-text, sans-serif;
-  background-color: black;
+  background-color: rgba(0, 0, 0, 0.9);
   color: white;
-  padding: .5rem 2rem;
+  padding: 0.5rem 2rem;
   width: fit-content;
   border-radius: 10rem;
   font-weight: 600;
-  height: 4rem;
+  height: 3rem;
   justify-content: center;
   display: flex;
   align-items: center;
-  line-height: 1.5
-;
+  line-height: 1.5;
 }
 
 .Button_website:hover {
   box-shadow: 5px 5px 10px rgba(36, 36, 36, 0.5);
-  color:bisque
-
+  color: bisque;
 }
 li {
   list-style: '•';
   color: white;
   font-size: 2rem;
-  padding-left: 1rem
+  padding-left: 1rem;
 }
 
 button.magnifier {
   cursor: pointer;
 }
 button {
-  background-color: #FAF9F8;
+  background-color: #faf9f8;
   background: none;
 }
-
 
 /* ///// Media Queries ///// */
 @media screen and (min-width: 769px) and (max-width: 1030px) {
@@ -168,34 +158,33 @@ button {
     font-size: 20rem;
   }
 
-.Button_website {
-  font-size: 1rem;
+  .Button_website {
+    font-size: 1rem;
     line-height: 1.5;
+  }
+  h4 {
+    font-size: 1.7rem;
+  }
+  h6 {
+    font-size: 1rem;
+  }
 }
-h4 {
-  font-size: 1.7rem;
-}
-h6 {
-  font-size: 1rem;
-}
-}
-
 
 @media screen and (min-width: 480px) and (max-width: 768px) {
   .main_type {
     font-size: 17rem;
   }
 
-button.Button_website {
-  font-size: 1rem;
-  height: 4rem
-}
-h2 {
-  font-size: 3.6rem;
-}
-h4 {
-  font-size: 1.6rem;
-}
+  button.Button_website {
+    font-size: 1rem;
+    height: 4rem;
+  }
+  h2 {
+    font-size: 3.6rem;
+  }
+  h4 {
+    font-size: 1.6rem;
+  }
 }
 
 @media screen and (max-width: 479px) {
@@ -203,37 +192,30 @@ h4 {
     font-size: 12.75rem;
   }
   .TopContainer {
-    margin-top:15rem
+    margin-top: 15rem;
   }
   button.Button_website {
     font-size: 1rem;
-    height: 3.75rem
+    height: 3.75rem;
   }
   h2 {
     font-size: 3.75rem;
     line-height: 1.2;
-   }
-   h4, .leadin {
+  }
+  h4,
+  .leadin {
     font-size: 1.5rem;
-   }
-   .h4.marginTop {
+  }
+  .h4.marginTop {
     margin-top: 3rem;
+  }
+  .video-slide {
+    margin-top: 3rem;
+  }
 }
-.video-slide {
-  margin-top: 3rem
-}
-}
 
-
-
-
-
-@import "~slick-carousel/slick/slick.css";
-@import "~slick-carousel/slick/slick-theme.css";
-
-
-
-
+@import '~slick-carousel/slick/slick.css';
+@import '~slick-carousel/slick/slick-theme.css';
 
 /* Each slide wrapper */
 .slide-wrapper {
@@ -263,7 +245,6 @@ h4 {
   opacity: 0;
 }
 
-
 @keyframes spin {
   to {
     transform: rotate(360deg);
@@ -271,7 +252,7 @@ h4 {
 }
 
 /* /////fade-in-out////// */
-.fade-wrapper{
+.fade-wrapper {
   transition: opacity 2.5s ease-in-out;
 }
 
@@ -283,8 +264,8 @@ h4 {
   opacity: 0;
 }
 
-
 /* ///// Video Controls ///// */
 
-
-video::-webkit-media-controls { filter: invert(1); }
+video::-webkit-media-controls {
+  filter: invert(1);
+}

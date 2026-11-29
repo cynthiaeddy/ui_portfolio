@@ -55,12 +55,8 @@ export const Carousel_selected = () => {
               onClick={() => goToSlide(index)}></button>
           ))}
         </div>
+        <h6 className='after_thought'>print editorial</h6>
       </div>
-      <button
-        className='Button_website iphone'
-        onClick={() => window.open('https://cynthiaeddy.me/print', '_blank')}>
-        more editorial work on cynthiaeddy.me
-      </button>
     </>
   )
 }

@@ -31,7 +31,7 @@ export const Cards = () => {
             <button className='Button_website'>view</button>
           </div>
         </Link>
-        <Link to='/work/editorial' className='IndieCard edit'>
+        <Link to='/work/selected' className='IndieCard edit'>
           <img className='CardImageHome edit' src={singles} alt={singles} />
           <div className='CardDek edit'>
             <h2 className='Card_hed'>Selected Works</h2>

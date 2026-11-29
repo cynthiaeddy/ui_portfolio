@@ -96,6 +96,12 @@
   color: #aaa;
 }
 
+h6.after_thought {
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: black;
+  margin-top: 2rem;
+}
 @media screen and (min-width: 769px) and (max-width: 1030px) {
   .carousel-content.shape {
     width: 70%;
