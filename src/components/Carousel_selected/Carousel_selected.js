@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './Carousel_selected.css'
-import { items } from './selected_items'
+import { selected_items } from './selected_items'
 import { FaArrowLeft, FaArrowRight } from 'react-icons/fa'
 
 export const Carousel_selected = () => {
@@ -11,7 +11,8 @@ export const Carousel_selected = () => {
   }
 
   const goToNext = () => {
-    if (currentIndex < items.length - 1) setCurrentIndex(currentIndex + 1)
+    if (currentIndex < selected_items.length - 1)
+      setCurrentIndex(currentIndex + 1)
   }
   /* eslint-disable */
   const goToSlide = index => {
@@ -32,22 +33,24 @@ export const Carousel_selected = () => {
         <div className='carousel-content shape'>
           <img
             className='carousel-image shape'
-            src={items[currentIndex].image}
-            alt={items[currentIndex].title}
+            src={selected_items[currentIndex].image}
+            alt={selected_items[currentIndex].title}
           />
-          <h1 className='carousel-title'>{items[currentIndex].title}</h1>
+          <h1 className='carousel-title'>
+            {selected_items[currentIndex].title}
+          </h1>
         </div>
 
         <button
-          className={`nav-button right ${currentIndex === items.length - 1 ? 'disabled' : ''}`}
+          className={`nav-button right ${currentIndex === selected_items.length - 1 ? 'disabled' : ''}`}
           onClick={goToNext}
           /* eslint-disable */
-          disabled={currentIndex === items.length - 1}>
+          disabled={currentIndex === selected_items.length - 1}>
           <FaArrowRight className='arrow-icon' />
         </button>
 
         <div className='carousel-indicators'>
-          {items.map((_, index) => (
+          {selected_items.map((_, index) => (
             <button
               key={index}
               className={`indicator ${index === currentIndex ? 'active' : ''}`}
