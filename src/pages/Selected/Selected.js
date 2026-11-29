@@ -1,10 +1,10 @@
-import { Carousel_selected_works } from '../../components/Carousel_selected_work/Carousel_selected_works'
-import './Selected.css'
+import { Carousel_selected } from '../../components/Carousel_selected/Carousel_selected'
+import '../Shape/Shape.css'
 
 export const Selected = () => {
   return (
-    <div className='SelectedContainer'>
-      <Carousel_selected_works />
+    <div className='ShapeContainer'>
+      <Carousel_selected />
     </div>
   )
 }
