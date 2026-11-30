@@ -1,19 +1,32 @@
-.carousel-container.shape {
+.carousel-container.shape.select {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  width: 100%;
 }
 
-.carousel-content.shape {
+.carousel-content.shape.select {
   overflow: hidden;
   background-color: #fff;
   width: 85%;
   border: 0.75px solid #000;
   border-radius: 20px;
   padding: 3.5rem 4rem 3.5rem 4rem;
+  height: 571px;
 }
+
+.carousel-content.shape.select video {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
 .carousel-image.shape {
   width: 100%;
   height: auto;
@@ -24,6 +37,16 @@
   text-align: center;
   font-size: 1.1rem;
   margin-top: 2rem;
+}
+.carousel-image.shape.select {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 550px;
+  margin: 0 auto;
+  border: none;
+  border-radius: 0;
 }
 
 /* Arrows outside image frame */
@@ -102,6 +125,7 @@ h6.after_thought {
   color: black;
   margin-top: 2rem;
 }
+
 @media screen and (min-width: 769px) and (max-width: 1030px) {
   .carousel-content.shape {
     width: 70%;

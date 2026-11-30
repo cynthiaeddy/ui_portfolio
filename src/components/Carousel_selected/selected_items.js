@@ -2,6 +2,9 @@ import item1 from '../../assets/shape/lightenlunch1.jpg'
 import item3 from '../../assets/selected/anasazistroke_size.jpg'
 import item4 from '../../assets/selected/sonata.jpg'
 import item5 from '../../assets/selected/july4.webp'
+import item6 from '../../assets/selected/fun1.mp4'
+import item7 from '../../assets/wh/mother2.mp4'
+import item8 from '../../assets/selected/fun2.mp4'
 
 // eslint-disable-next-line no-sparse-arrays
 export const selected_items = [
@@ -20,5 +23,17 @@ export const selected_items = [
   {
     image: item5,
     title: 'Print Editorial',
+  },
+  {
+    video: item6,
+    title: 'Digital Editorial',
+  },
+  {
+    video: item7,
+    title: 'Digital Editorial',
+  },
+  {
+    video: item8,
+    title: 'Digital Editorial',
   },
 ]

@@ -21,7 +21,7 @@ export const Carousel_selected = () => {
 
   return (
     <>
-      <div className='carousel-container shape'>
+      <div className='carousel-container shape select'>
         <button
           className={`nav-button left ${currentIndex === 0 ? 'disabled' : ''}`}
           onClick={goToPrevious}
@@ -30,12 +30,23 @@ export const Carousel_selected = () => {
           <FaArrowLeft className='arrow-icon' />
         </button>
 
-        <div className='carousel-content shape'>
-          <img
-            className='carousel-image shape'
-            src={selected_items[currentIndex].image}
-            alt={selected_items[currentIndex].title}
-          />
+        <div className='carousel-content shape select'>
+          {selected_items[currentIndex].video ? (
+            <video
+              key={currentIndex}
+              className='carousel-image shape select'
+              src={selected_items[currentIndex].video}
+              controls
+              playsInline
+              preload='metadata'
+            />
+          ) : (
+            <img
+              className='carousel-image shape'
+              src={selected_items[currentIndex].image}
+              alt={selected_items[currentIndex].title}
+            />
+          )}
         </div>
 
         <button
