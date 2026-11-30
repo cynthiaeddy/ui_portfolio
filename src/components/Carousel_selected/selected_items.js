@@ -2,9 +2,9 @@ import item1 from '../../assets/shape/lightenlunch1.jpg'
 import item3 from '../../assets/selected/anasazistroke_size.jpg'
 import item4 from '../../assets/selected/sonata.jpg'
 import item5 from '../../assets/selected/july4.webp'
-import item6 from '../../assets/selected/fun1.mp4'
+import item6 from '../../assets/selected/funb.mp4'
 import item7 from '../../assets/wh/mother2.mp4'
-import item8 from '../../assets/selected/fun2.mp4'
+import item8 from '../../assets/selected/funa.mp4'
 
 // eslint-disable-next-line no-sparse-arrays
 export const selected_items = [
