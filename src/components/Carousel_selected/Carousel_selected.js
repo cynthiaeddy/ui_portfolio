@@ -38,6 +38,8 @@ export const Carousel_selected = () => {
               src={selected_items[currentIndex].video}
               controls
               playsInline
+              disablePictureInPicture
+              controlsList='nodownload nofullscreen noremoteplayback'
               preload='metadata'
             />
           ) : (

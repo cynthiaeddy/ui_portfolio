@@ -26,6 +26,8 @@ export const Carousel_slide_ipad = ({ src, notifyReady }) => {
         ref={videoRef}
         src={src}
         controls
+        controlsList='nodownload nofullscreen noremoteplayback'
+        disablePictureInPicture
         onLoadedMetadata={handleLoaded}
         onCanPlay={handleLoaded}
         className={`video-player ${isReady ? 'visible' : 'hidden'}`}
