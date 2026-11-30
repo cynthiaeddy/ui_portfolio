@@ -34,7 +34,7 @@ export const Carousel_shape = () => {
             src={items[currentIndex].image}
             alt={items[currentIndex].title}
           />
-          <h1 className='carousel-title'>{items[currentIndex].title}</h1>
+          {/* <h1 className='carousel-title'>{items[currentIndex].title}</h1> */}
         </div>
 
         <button
