@@ -68,8 +68,8 @@ export const Carousel_selected = () => {
               onClick={() => goToSlide(index)}></button>
           ))}
         </div>
-        <h6 className='carousel-title'>{selected_items[currentIndex].title}</h6>
       </div>
+      <h6 className='carousel-title'>{selected_items[currentIndex].title}</h6>
     </>
   )
 }

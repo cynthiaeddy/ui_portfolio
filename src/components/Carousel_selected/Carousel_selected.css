@@ -20,7 +20,7 @@
 .carousel-content.shape.select video {
   display: block;
   width: auto;
-  height: 100%;
+  height: 530px;
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
@@ -66,9 +66,9 @@
   transform: translateY(-50%);
   z-index: 5;
 }
-.nav-button.select {
+/* .nav-button.select {
   top: 45%;
-}
+} */
 
 .nav-button.left {
   left: -5px;
@@ -130,9 +130,15 @@ h6.after_thought {
 }
 
 @media screen and (min-width: 769px) and (max-width: 1030px) {
-  .carousel-content.shape {
+  .carousel-content.shape.select {
     width: 70%;
-    padding: 2.5rem 3rem 1rem 3rem;
+    padding: 2.5rem 3rem;
+    height: auto;
+  }
+  .carousel-content.shape.select video {
+    height: auto;
+    max-height: 530px;
+    max-width: 100%;
   }
   .nav-button.right {
     right: 30px;
@@ -143,17 +149,24 @@ h6.after_thought {
 }
 
 @media screen and (min-width: 480px) and (max-width: 768px) {
-  .carousel-content.shape {
+  .carousel-content.shape.select {
     width: 70%;
-    padding: 2rem 2.5rem 0.5rem 2.5rem;
+    height: auto;
+    padding: 2rem 2.5rem;
   }
-  .nav-button.right {
-    right: 20px;
-  }
-  .nav-button.left {
-    left: 20px;
-  }
+  /* @media screen and (min-width: 480px) and (max-width: 768px) {
+  .carousel-content.shape {
+    padding: 2rem 2.5rem 0.5rem;
+    width: 70%;
+  } */
 }
+/* .nav-button.right {
+  right: 20px;
+}
+.nav-button.left {
+  left: 20px;
+} */
+/* } */
 @media screen and (max-width: 479px) {
   .carousel-content.shape {
     width: 70%;
