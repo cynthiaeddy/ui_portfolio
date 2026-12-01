@@ -36,7 +36,7 @@
 .carousel-title {
   text-align: center;
   font-size: 1.1rem;
-  margin-top: 2rem;
+  margin-top: 3rem;
 }
 .carousel-image.shape.select {
   display: block;
@@ -65,6 +65,9 @@
   top: 50%;
   transform: translateY(-50%);
   z-index: 5;
+}
+.nav-button.select {
+  top: 45%;
 }
 
 .nav-button.left {

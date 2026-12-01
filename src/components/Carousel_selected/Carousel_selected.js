@@ -23,7 +23,7 @@ export const Carousel_selected = () => {
     <>
       <div className='carousel-container shape select'>
         <button
-          className={`nav-button left ${currentIndex === 0 ? 'disabled' : ''}`}
+          className={`nav-button left select ${currentIndex === 0 ? 'disabled' : ''}`}
           onClick={goToPrevious}
           /* eslint-disable */
           disabled={currentIndex === 0}>
@@ -52,7 +52,7 @@ export const Carousel_selected = () => {
         </div>
 
         <button
-          className={`nav-button right ${currentIndex === selected_items.length - 1 ? 'disabled' : ''}`}
+          className={`nav-button right select ${currentIndex === selected_items.length - 1 ? 'disabled' : ''}`}
           onClick={goToNext}
           /* eslint-disable */
           disabled={currentIndex === selected_items.length - 1}>
