@@ -13,40 +13,32 @@
   width: 85%;
   border: 0.75px solid #000;
   border-radius: 20px;
-  padding: 3.5rem 4rem 3.5rem 4rem;
-  height: 571px;
+  padding: 3.5rem 4rem;
+  aspect-ratio: 1.42;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
+/* Images and videos */
+.carousel-image.shape.select,
 .carousel-content.shape.select video {
   display: block;
   width: auto;
-  height: 530px;
+  height: 100%;
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
   margin: 0 auto;
-}
-
-.carousel-image.shape {
-  width: 100%;
-  height: auto;
-  display: block;
+  border: none;
+  border-radius: 0;
 }
 
 .carousel-title {
   text-align: center;
   font-size: 1.1rem;
   margin-top: 3rem;
-}
-.carousel-image.shape.select {
-  display: block;
-  width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: 550px;
-  margin: 0 auto;
-  border: none;
-  border-radius: 0;
 }
 
 /* Arrows outside image frame */
@@ -66,9 +58,6 @@
   transform: translateY(-50%);
   z-index: 5;
 }
-/* .nav-button.select {
-  top: 45%;
-} */
 
 .nav-button.left {
   left: -5px;
@@ -87,6 +76,8 @@
   font-size: 14px;
   pointer-events: none;
 }
+
+/* Carousel indicators */
 .carousel-indicators {
   display: flex;
   justify-content: center;
@@ -101,7 +92,7 @@
   height: 0.5rem;
   margin: 0 1.2rem;
   cursor: pointer;
-  transition: background-color 0.3s;
+  transition: background-color 0.3s ease;
 }
 
 .indicator.active {
@@ -126,55 +117,43 @@ h6.after_thought {
   font-size: 1.1rem;
   margin-top: 2rem;
   color: black;
-  margin-top: 2rem;
 }
 
+/* Tablet landscape */
 @media screen and (min-width: 769px) and (max-width: 1030px) {
   .carousel-content.shape.select {
     width: 70%;
     padding: 2.5rem 3rem;
-    height: auto;
   }
-  .carousel-content.shape.select video {
-    height: auto;
-    max-height: 530px;
-    max-width: 100%;
-  }
+
   .nav-button.right {
     right: 30px;
   }
+
   .nav-button.left {
     left: 30px;
   }
 }
 
+/* Tablet portrait */
 @media screen and (min-width: 480px) and (max-width: 768px) {
   .carousel-content.shape.select {
     width: 70%;
-    height: auto;
     padding: 2rem 2.5rem;
   }
-  /* @media screen and (min-width: 480px) and (max-width: 768px) {
-  .carousel-content.shape {
-    padding: 2rem 2.5rem 0.5rem;
-    width: 70%;
-  } */
 }
-/* .nav-button.right {
-  right: 20px;
-}
-.nav-button.left {
-  left: 20px;
-} */
-/* } */
+
+/* Mobile */
 @media screen and (max-width: 479px) {
-  .carousel-content.shape {
+  .carousel-content.shape.select {
     width: 70%;
-    padding: 1.5rem 2rem 0rem 2rem;
+    padding: 1.5rem 2rem;
   }
+
   .nav-button.right {
     right: 0.2rem;
   }
+
   .nav-button.left {
     left: 0.2rem;
   }

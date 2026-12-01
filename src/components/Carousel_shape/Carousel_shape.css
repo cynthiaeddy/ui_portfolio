@@ -99,7 +99,7 @@
 @media screen and (min-width: 769px) and (max-width: 1030px) {
   .carousel-content.shape {
     width: 70%;
-    padding: 2.5rem 3rem 1rem 3rem;
+    padding: 2.5rem 3rem;
   }
   .nav-button.right {
     right: 30px;
@@ -112,7 +112,7 @@
 @media screen and (min-width: 480px) and (max-width: 768px) {
   .carousel-content.shape {
     width: 70%;
-    padding: 2rem 2.5rem 0.5rem 2.5rem;
+    padding: 2rem 2.5rem;
   }
   .nav-button.right {
     right: 20px;
