@@ -28,6 +28,8 @@ export const Carousel_slide = ({ src, notifyReady }) => {
         controls
         onLoadedMetadata={handleLoaded}
         onCanPlay={handleLoaded}
+        controlsList='nodownload nofullscreen noremoteplayback'
+        disablePictureInPicture
         className={`video-player ${isReady ? 'visible' : 'hidden'}`}
       />
     </div>

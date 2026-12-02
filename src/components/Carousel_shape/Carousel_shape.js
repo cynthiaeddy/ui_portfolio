@@ -13,8 +13,8 @@ export const Carousel_shape = () => {
   const goToNext = () => {
     if (currentIndex < items.length - 1) setCurrentIndex(currentIndex + 1)
   }
-
-  const goToSlide = (index) => {
+  /* eslint-disable */
+  const goToSlide = index => {
     setCurrentIndex(index)
   }
 
@@ -24,8 +24,7 @@ export const Carousel_shape = () => {
         <button
           className={`nav-button left ${currentIndex === 0 ? 'disabled' : ''}`}
           onClick={goToPrevious}
-          disabled={currentIndex === 0}
-        >
+          disabled={currentIndex === 0}>
           <FaArrowLeft className='arrow-icon' />
         </button>
 
@@ -35,14 +34,13 @@ export const Carousel_shape = () => {
             src={items[currentIndex].image}
             alt={items[currentIndex].title}
           />
-          <h1 className='carousel-title'>{items[currentIndex].title}</h1>
+          {/* <h1 className='carousel-title'>{items[currentIndex].title}</h1> */}
         </div>
 
         <button
           className={`nav-button right ${currentIndex === items.length - 1 ? 'disabled' : ''}`}
           onClick={goToNext}
-          disabled={currentIndex === items.length - 1}
-        >
+          disabled={currentIndex === items.length - 1}>
           <FaArrowRight className='arrow-icon' />
         </button>
 
@@ -51,15 +49,13 @@ export const Carousel_shape = () => {
             <button
               key={index}
               className={`indicator ${index === currentIndex ? 'active' : ''}`}
-              onClick={() => goToSlide(index)}
-            ></button>
+              onClick={() => goToSlide(index)}></button>
           ))}
         </div>
       </div>
       <button
         className='Button_website iphone'
-        onClick={() => window.open('https://cynthiaeddy.me/print', '_blank')}
-      >
+        onClick={() => window.open('https://cynthiaeddy.me/print', '_blank')}>
         more editorial work on cynthiaeddy.me
       </button>
     </>

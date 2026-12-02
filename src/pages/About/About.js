@@ -25,15 +25,10 @@ export const About = () => {
 
         <h3 className='AboutText'>
           working on iPad and iPhone interfaces before they became the norm.
-          Along the way, I completed both a software development and a UX/UI
-          design bootcamp — training that deepened my ability to think across
-          disciplines and bridge design with development.
-          <br />
-          <br />
-          With a foundation in editorial storytelling and technical fluency, I
-          create user-centered experiences that are both intuitive and visually
-          engaging — across editorial sites, e-commerce projects, and custom web
-          apps.
+          I’ve also completed programs in UX/UI and software development. My
+          work spans editorial, websites, ecommerce, and custom web
+          applications. I enjoy the variety, from the creative process to the
+          technical challenges of bringing a project to life.
           <br />
           <br />
           Outside of work, I like to keep my hands busy — quilting,
@@ -47,8 +42,8 @@ export const About = () => {
             href={cynthia_eddy_resume}
             target='_blank'
             rel='noopener noreferrer'
-            className='About_link'
-          >
+            /* eslint-disable */
+            className='About_link'>
             <div className='AboutResume view'>
               view my resume <span className='AboutResume_span'> |</span>{' '}
             </div>

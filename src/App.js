@@ -12,6 +12,7 @@ import { Fh } from './pages/CaseStudies/Fh'
 import { Nyt } from './pages/CaseStudies/Nyt'
 import { Wh } from './pages/Wh/Wh'
 import { Shape } from './pages/Shape/Shape'
+import { Selected } from './pages/Selected/Selected'
 import { Work } from './pages/Work/Work'
 import { Splash } from './pages/Splash'
 import useGoatCounter from './components/useGoatCounter'
@@ -54,6 +55,7 @@ const App = () => {
       <Route exact path='/work/fh' element={<Fh />} />
       <Route exact path='/work/wh' element={<Wh />} />
       <Route exact path='/work/editorial' element={<Shape />} />
+      <Route exact path='/work/selected' element={<Selected />} />
     </Routes>
   )
   return (
