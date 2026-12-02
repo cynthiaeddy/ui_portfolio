@@ -197,6 +197,7 @@ button {
   button.Button_website {
     font-size: 1rem;
     height: 3.75rem;
+    margin: 2rem;
   }
   h2 {
     font-size: 3.75rem;

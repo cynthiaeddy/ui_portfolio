@@ -38,7 +38,8 @@
 .carousel-title {
   text-align: center;
   font-size: 1.1rem;
-  margin-top: 3rem;
+  /* margin-top: 3rem; */
+  margin: 3rem 2rem;
 }
 
 /* Arrows outside image frame */
@@ -154,7 +155,7 @@ h6.after_thought {
 @media screen and (max-width: 479px) {
   .carousel-content.shape.select {
     width: 70%;
-    padding: 1.5rem 2rem;
+    padding: 1.5rem;
   }
 
   .nav-button.right {

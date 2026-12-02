@@ -124,7 +124,7 @@
 @media screen and (max-width: 479px) {
   .carousel-content.shape {
     width: 70%;
-    padding: 1.5rem 2rem 0rem 2rem;
+    padding: 1.5rem;
   }
   .nav-button.right {
     right: 0.2rem;
