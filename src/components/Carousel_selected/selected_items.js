@@ -5,6 +5,7 @@ import item8 from '../../assets/selected/fun.mp4'
 import item9 from '../../assets/selected/city.mp4'
 import item10 from '../../assets/selected/lyme.mp4'
 import item7 from '../../assets/selected/music.webp'
+import item2 from '../../assets/selected/cover_grondal.jpg'
 
 // eslint-disable-next-line no-sparse-arrays
 export const selected_items = [
@@ -35,5 +36,10 @@ export const selected_items = [
   {
     video: item10,
     title: 'Digital Editorial',
+  },
+  {
+    image: item2,
+    title:
+      "my great-Grandfather's  photography · Book Design · Art Direction · Production",
   },
 ]
