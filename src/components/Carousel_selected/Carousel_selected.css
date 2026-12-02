@@ -141,6 +141,13 @@ h6.after_thought {
     width: 70%;
     padding: 2rem 2.5rem;
   }
+
+  .nav-button.right {
+    right: 20px;
+  }
+  .nav-button.left {
+    left: 20px;
+  }
 }
 
 /* Mobile */
