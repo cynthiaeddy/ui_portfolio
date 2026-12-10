@@ -1,6 +1,7 @@
-import React, { useState } from 'react'
+import React, { useState, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import emailjs from '@emailjs/browser'
+import ReCAPTCHA from 'react-google-recaptcha'
 import './Contact.css'
 
 export const Contact = () => {
@@ -9,50 +10,55 @@ export const Contact = () => {
   const [message, setMessage] = useState('')
   const [statusMessage, setStatusMessage] = useState('')
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [isSending, setIsSending] = useState(false)
 
-  const handleSubmit = (e) => {
+  const recaptchaRef = useRef(null)
+  /* eslint-disable */
+  const handleSubmit = async e => {
     e.preventDefault()
-    console.log(
-      'in form, testing keys',
-      process.env.REACT_APP_SERVICE_ID,
-      'template id',
-      process.env.REACT_APP_TEMPLATE_ID,
-      'template public',
-      e.target,
-      process.env.REACT_APP_EMAILJS_PUBLIC_KEY,
-    )
-    setTimeout(() => {
-      setIsSubmitted(true) // Set to true when submission is successful
-    }, 1000) // Simulating a delay
-    emailjs
-      .sendForm(
+
+    if (isSending) return
+
+    setIsSending(true)
+    setStatusMessage('')
+
+    try {
+      const token = await recaptchaRef.current.executeAsync()
+
+      if (!token) {
+        throw new Error('Verification failed')
+      }
+
+      await emailjs.send(
         process.env.REACT_APP_SERVICE_ID,
         process.env.REACT_APP_TEMPLATE_ID,
-        e.target,
+        {
+          name,
+          email,
+          message,
+          'g-recaptcha-response': token,
+        },
         process.env.REACT_APP_EMAILJS_PUBLIC_KEY,
       )
-      .then(
-        (result) => {
-          console.log(result.text)
-          // Reset the form fields
-          setName('')
-          setEmail('')
-          setMessage('')
-          setStatusMessage('Email sent success')
-        },
-        (error) => {
-          console.log(error.text)
-          setStatusMessage(`${error.text} happened`)
-        },
-      )
+
+      setName('')
+      setEmail('')
+      setMessage('')
+      setIsSubmitted(true)
+    } catch (error) {
+      console.error('Email submission failed:', error)
+
+      setStatusMessage('Unable to send your message. Please try again.')
+    } finally {
+      recaptchaRef.current?.reset()
+      setIsSending(false)
+    }
   }
-  console.log('name', name, 'email', email, 'statusMessage', statusMessage)
 
   return (
     <section className={`Container contact ${isSubmitted ? 'submitted' : ''}`}>
       <div className='Container_overlord'>
         {isSubmitted ? (
-          // UI shown after successful submission
           <section className='SecondContainer success'>
             <div className='AboutContact success'>thank you!</div>
             <h4 className='h4 contact'>
@@ -65,6 +71,7 @@ export const Contact = () => {
         ) : (
           <section className='SecondContainer form'>
             <div className='AboutContact'>say hello</div>
+
             <form className='ContactForm' onSubmit={handleSubmit}>
               <div className='ContactForm text'>
                 <label htmlFor='name' className='Contact_text'>
@@ -75,9 +82,12 @@ export const Contact = () => {
                   id='name'
                   name='name'
                   value={name}
-                  onChange={(e) => setName(e.target.value)}
+                  onChange={e => setName(e.target.value)}
+                  required
+                  maxLength={100}
                 />
               </div>
+
               <div className='ContactForm text'>
                 <label htmlFor='email' className='Contact_text email'>
                   Email
@@ -87,9 +97,12 @@ export const Contact = () => {
                   id='email'
                   name='email'
                   value={email}
-                  onChange={(e) => setEmail(e.target.value)}
+                  onChange={e => setEmail(e.target.value)}
+                  required
+                  maxLength={254}
                 />
               </div>
+
               <div className='ContactForm text'>
                 <label htmlFor='message' className='Contact_text email message'>
                   Message
@@ -98,12 +111,30 @@ export const Contact = () => {
                   id='message'
                   name='message'
                   value={message}
-                  onChange={(e) => setMessage(e.target.value)}
+                  onChange={e => setMessage(e.target.value)}
+                  required
+                  maxLength={5000}
                 />
               </div>
-              <button type='submit' className='Button_website form'>
-                Send
+
+              <ReCAPTCHA
+                ref={recaptchaRef}
+                size='invisible'
+                sitekey={process.env.REACT_APP_RECAPTCHA_SITE_KEY}
+              />
+
+              <button
+                type='submit'
+                className='Button_website form'
+                disabled={isSending}>
+                {isSending ? 'Sending...' : 'Send'}
               </button>
+
+              {statusMessage && (
+                <p className='Contact_status' role='alert'>
+                  {statusMessage}
+                </p>
+              )}
             </form>
           </section>
         )}
